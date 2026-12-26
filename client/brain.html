@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#1b060d" />
+    <title>brain-office</title>
+    <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" sizes="32x32" />
+  </head>
+  <body>
+    <main id="screen">
+      <section id="office">
+        <iframe title="Office of the agents" src="/"></iframe>
+        <button id="b-hide" class="button strong" type="button"></button>
+      </section>
+      <section id="panel">
+        <div id="bar">
+          <button id="b-main" class="tab" type="button"></button>
+          <button id="b-projects" class="tab" type="button"></button>
+          <label class="search"><span id="search-label" class="sr-only"></span><input id="search" type="search" autocomplete="off" /></label>
+          <button id="b-widen" class="button" type="button"></button>
+        </div>
+        <p id="notice" role="status" hidden></p>
+        <div id="tiles"></div>
+      </section>
+    </main>
+    <dialog id="note" aria-labelledby="note-title"></dialog>
+    <dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+    <script type="module" src="/src/brain/main.ts"></script>
+  </body>
+</html>
